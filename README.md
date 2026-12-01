@@ -1,6 +1,6 @@
 # Network Intrusion Detection — TON_IoT ML Project
 
-##Google drive link: https://drive.google.com/drive/folders/1GQWczw27WD-Lkp-96Mw1ahkac7DuiDi1?usp=drive_link
+**Google drive link:** https://drive.google.com/drive/folders/1GQWczw27WD-Lkp-96Mw1ahkac7DuiDi1?usp=drive_link
 
 ## Project Overview
 This project implements a binary classification workflow to detect malicious network traffic (Network Intrusion Detection) using Zeek network flow logs from the **TON_IoT Network Dataset**.
